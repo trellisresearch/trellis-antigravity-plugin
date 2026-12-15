@@ -40,7 +40,7 @@ Ask Antigravity:
 | File | Purpose |
 | --- | --- |
 | `plugin.json` | Name, version and Marketplace listing. |
-| `mcp_config.json` | One remote MCP server, `mcp`, at `https://mcp.trellis.law/gemini`. |
+| `mcp_config.json` | One remote MCP server, `mcp`, at `https://mcp.trellis.law/antigravity`. |
 
 Nothing runs on your machine: no scripts, binaries or local servers. Searches and documents come from the Trellis MCP server over HTTPS, using your own Trellis account and its permissions.
 
